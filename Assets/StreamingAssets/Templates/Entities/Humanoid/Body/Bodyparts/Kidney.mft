@@ -1,0 +1,16 @@
+# id: bodypart.humanoid.kidney
+# author: mftdev
+
+Name: Kidney
+Discription: ...
+
+Max Health: 1000
+
+Gathering: 
+Excreting: 
+
+Consumtion:
+Production:
+
+Storage: 
+SharedStorage:

@@ -1,0 +1,16 @@
+# id: bodypart.humanoid.eye
+# author: mftdev
+
+Name: Eye
+Discription: ...
+
+Max Health: 500
+
+Gathering:
+Excreting: 
+
+Consumtion:
+Production:
+
+Storage:
+SharedStorage:

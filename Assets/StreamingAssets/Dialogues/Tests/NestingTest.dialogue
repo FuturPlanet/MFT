@@ -1,0 +1,33 @@
+# id: nestingtest
+# title: The Nesting Test
+# author: mftdev
+
+(REPEAT)
+if{{lastNode() == REPEAT}}
+Steve from Accounting: "Oh, we are back here!"
+else{{}}
+Steve from Accounting: "Let's repeat and see what happens!"
+end{{}}
+
+if{{getVar(mftdev.nesting,Count) >= 3 && getVar(mftdev.nesting,Count) < 6}}
+Steve from Accounting: "Looks like we are past three now."
+elseif{{getVar(mftdev.nesting,Count) >= 6}}
+Steve from Accounting: "We reached six now."
+end{{}}
+if{{getVar(mftdev.nesting,Count) >= 8 && getVar(mftdev.nesting,Count) < 11}}
+Steve from Accounting: "We are at {{getVar(mftdev.nesting,Count)}} now to be exact."
+if{{getVar(mftdev.nesting,Count) == 10}}
+Steve from Accounting: "I am a funny little nested if, that happens on 10."
+if{{lastNode() == REPEAT}}
+Steve from Accounting: "Psst, I am double nested :D"
+end{{}}
+else{{}}
+Steve from Accounting: "I am a funny little nested else."
+end{{}}
+elseif{{getVar(mftdev.nesting,Count) >= 12}}
+Steve from Accounting: "HOLY SHIT! We are at {{getVar(mftdev.nesting,Count)}} now to be exact."
+else{{}}
+Steve from Accounting: "Huh???"
+end{{}}
+
+> "Repeat" -> mathVar(mftdev.nesting,Count,++) -> (REPEAT)

@@ -1,0 +1,16 @@
+# id: bodypart.humanoid.liver
+# author: mftdev
+
+Name: Liver
+Discription: ...
+
+Max Health: 1000
+
+Gathering:
+Excreting: 
+
+Consumtion: mftdev.bodyenergy, 20
+Production: mftdev.heat, 20
+
+Storage: 
+SharedStorage:

@@ -1,0 +1,16 @@
+# id: bodypart.humanoid.chest
+# author: mftdev
+
+Name: Chest
+Discription: ...
+
+Max Health: 10000
+
+Gathering: 
+Excreting: 
+
+Consumtion: 
+Production:
+
+Storage:
+SharedStorage:

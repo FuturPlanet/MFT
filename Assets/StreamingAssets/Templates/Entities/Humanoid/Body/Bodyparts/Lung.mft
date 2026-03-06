@@ -1,0 +1,16 @@
+# id: bodypart.humanoid.lung
+# author: mftdev
+
+Name: Lung
+Discription: ...
+
+Max Health: 1000
+
+Gathering: mftdev.oxygen, 70
+Excreting: 
+
+Consumtion: mftdev.bodyenergy, 25 
+Production: mftdev.heat, 25
+
+Storage: 
+SharedStorage: mftdev.oxygen, 4200

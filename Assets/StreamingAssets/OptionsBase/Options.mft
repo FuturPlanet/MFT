@@ -1,0 +1,11 @@
+# id: options
+# author: mftdev
+
+Screen: Borderless
+Resolution: 1920x1080
+
+Master Volume: 0.5
+Music Volume: 1
+Text Volume: 1
+SFX Volume: 1
+Abience Volume: 1

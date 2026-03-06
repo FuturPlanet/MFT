@@ -1,0 +1,16 @@
+# id: bodypart.humanoid.tongue
+# author: mftdev
+
+Name: Tongue
+Discription: ...
+
+Max Health: 500
+
+Gathering:
+Excreting: 
+
+Consumtion:
+Production:
+
+Storage:
+SharedStorage:

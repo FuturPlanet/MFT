@@ -1,0 +1,26 @@
+# id: example
+# title: The Example Encounter
+# author: mftdev
+
+(START) 
+Guard: "Halt! Who goes there?"
+> "I'm just a traveler." -> (TRAVELER_RESPONSE)
+> "None of your business." -> (RUDE_RESPONSE)
+
+(TRAVELER_RESPONSE) 
+Guard: "A traveler, eh? You’d best state your purpose here."
+> "I'm here to trade." -> (TRADE)
+> "Just passing through." -> (PASS_THROUGH)
+
+(RUDE_RESPONSE) 
+Guard: "Watch your tongue, stranger. We don’t take kindly to troublemakers."
+> "Sorry, I didn’t mean it." -> (TRAVELER_RESPONSE)
+> "Try and stop me!" -> action(startCombat)
+
+(TRADE) 
+Guard: "The market’s open, head to the square. But don’t cause any trouble."
+> "Thanks." -> action(endDialog)
+
+(PASS_THROUGH) 
+Guard: "Very well. Keep your head down and move along."
+> "Understood." -> action(endDialog)

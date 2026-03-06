@@ -1,0 +1,64 @@
+# id: humanoid
+# author: mftdev
+
+Entity: Humanoid
+│
+└── Core: Torso
+    ├── Skin
+    │    └── Fat
+    │
+    ├── Head (encased)
+    │   ├── Brain (encased)
+    │   ├── Eye "Left Eye"
+    │   ├── Eye "Right Eye"
+    │   ├── Ear "Left Ear"
+    │   ├── Ear "Right Ear"
+    │   ├── Nose
+    │   └── Jaw
+    │       └── Tongue (encased)
+    │
+    ├── Chest (encased)
+    │   ├── Heart (encased)
+    │   ├── Lung "Left Lung" (encased)
+    │   ├── Lung "Right Lung" (encased)
+    │   ├── Stomach (encased)
+    │   ├── Liver (encased)
+    │   ├── Kidney "Left Kidney" (encased)
+    │   ├── Kidney "Right Kidney" (encased)
+    │   └── Intestines (encased)
+    │
+    ├── Pelvis (encased)
+    │   ├── Bladder (encased)
+    │   ├── Leg "Left Leg"
+    │   │   └── Foot "Left Foot"
+    │   │       ├── Toe "Left Big Toe"
+    │   │       ├── Toe "Left Index Toe"
+    │   │       ├── Toe "Left Middle Toe"
+    │   │       ├── Toe "Left Ring Toe"
+    │   │       └── Toe "Left Pinky Toe"
+    │   │
+    │   └── Leg "Right Leg"
+    │       └── Foot "Right Foot"
+    │           ├── Toe "Right Big Toe"
+    │           ├── Toe "Right Second Toe"
+    │           ├── Toe "Right Middle Toe"
+    │           ├── Toe "Right Fourth Toe"
+    │           └── Toe "Right Pinky Toe"
+    │
+    ├── Shoulder "Left Shoulder"
+    │   └── Arm "Left Arm"
+    │       └── Hand "Left Hand"
+    │           ├── Finger "Left Thumb"
+    │           ├── Finger "Left Index Finger"
+    │           ├── Finger "Left Middle Finger"
+    │           ├── Finger "Left Ring Finger"
+    │           └── Finger "Left Pinky"
+    │
+    └── Shoulder "Right Shoulder"
+        └── Arm "Right Arm"
+            └── Hand "Right Hand"
+                ├── Finger "Right Thumb"
+                ├── Finger "Right Index Finger"
+                ├── Finger "Right Middle Finger"
+                ├── Finger "Right Ring Finger"
+                └── Finger "Right Pinky"

@@ -1,0 +1,73 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vscode/master/extensions/theme-set/syntaxes/plist.tmLanguage.schema.json",
+  "name": "Dialog Language",
+  "scopeName": "source.dialog",
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#metadata" },
+    { "include": "#node" },
+    { "include": "#choice" },
+    { "include": "#action" }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.line.number-sign.dialog",
+          "match": "^(?!#\\s*(id|title|author):).*#.*$"
+        },
+        {
+          "name": "comment.line.double-slash.dialog",
+          "match": "//.*$"
+        }
+      ]
+    },
+    "metadata": {
+      "patterns": [
+        {
+          "name": "meta.header.dialog",
+          "match": "^#\\s*(id|title|author):\\s*(.*)$",
+          "captures": {
+            "1": { "name": "keyword.control.dialog" },
+            "2": { "name": "string.unquoted.dialog" }
+          }
+        }
+      ]
+    },
+    "node": {
+      "patterns": [
+        {
+          "name": "entity.name.function.node.dialog",
+          "match": "^\\(([A-Za-z0-9_\\-]+)\\)\\s*([^:]+):\\s*\"([^\"]*)\"",
+          "captures": {
+            "1": { "name": "variable.parameter.node-id.dialog" },
+            "2": { "name": "entity.name.speaker.dialog" },
+            "3": { "name": "string.quoted.dialog" }
+          }
+        }
+      ]
+    },
+    "choice": {
+      "patterns": [
+        {
+          "name": "meta.choice.dialog",
+          "match": "^\\s*>\\s*\"([^\"]*)\"\\s*->\\s*(?:\\(([^)]+)\\)|action\\(([^)]+)\\))",
+          "captures": {
+            "1": { "name": "string.quoted.choice.dialog" },
+            "2": { "name": "constant.language.next-node.dialog" },
+            "3": { "name": "support.function.action.dialog" }
+          }
+        }
+      ]
+    },
+    "action": {
+      "patterns": [
+        {
+          "name": "support.function.action.dialog",
+          "match": "action\\(([^)]+)\\)"
+        }
+      ]
+    }
+  },
+  "scopeName": "source.dialog"
+}

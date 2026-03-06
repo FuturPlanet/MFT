@@ -1,0 +1,16 @@
+# id: bodypart.humanoid.fat
+# author: mftdev
+
+Name: Fat
+Discription: ...
+
+Max Health: 20000
+
+Gathering:
+Excreting: 
+
+Consumtion:
+Production:
+
+Storage:
+SharedStorage: mftdev.food, 48000

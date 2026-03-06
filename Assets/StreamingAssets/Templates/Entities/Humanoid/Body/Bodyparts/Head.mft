@@ -1,0 +1,16 @@
+# id: bodypart.humanoid.head
+# author: mftdev
+
+Name: Head
+Discription: ...
+
+Max Health: 3000
+
+Gathering:
+Excreting: 
+
+Consumtion:
+Production:
+
+Storage:
+SharedStorage:

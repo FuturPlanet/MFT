@@ -1,0 +1,26 @@
+{
+  "name": "dialog-language-support",
+  "displayName": "Dialog Language Support",
+  "description": "Syntax highlighting for .dialog files (Unity Dialog System)",
+  "version": "1.0.0",
+  "publisher": "localdev",
+  "engines": { "vscode": "^1.60.0" },
+  "categories": [ "Programming Languages" ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "dialog",
+        "aliases": [ "Dialog", "dialog" ],
+        "extensions": [ ".dialog" ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "dialog",
+        "scopeName": "source.dialog",
+        "path": "./syntaxes/dialog.tmLanguage.json"
+      }
+    ]
+  }
+}

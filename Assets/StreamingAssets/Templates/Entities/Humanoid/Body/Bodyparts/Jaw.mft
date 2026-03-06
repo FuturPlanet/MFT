@@ -1,0 +1,16 @@
+# id: bodypart.humanoid.jaw
+# author: mftdev
+
+Name: Jaw
+Discription: ...
+
+Max Health: 2000
+
+Gathering:
+Excreting: 
+
+Consumtion:
+Production:
+
+Storage:
+SharedStorage:

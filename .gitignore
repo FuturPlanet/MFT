@@ -6,8 +6,6 @@
 /[Ll]ibrary/
 /[Tt]emp/
 /[Oo]bj/
-/[Bb]uild/
-/[Bb]uilds/
 /[Ll]ogs/
 /[Uu]ser[Ss]ettings/
 *.log
@@ -73,3 +71,23 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Plugins
+/[Aa]ssets/[Pp]lugins/QFSW*/
+/[Aa]ssets/QFSW*/
+/[Aa]ssets/[Pp]lugins/Easy Save 3*/
+/[Aa]ssets/Easy Save 3*/
+/[Aa]ssets/[Pp]lugins/EasySave*/
+/[Aa]ssets/TextMesh Pro/
+/[Aa]ssets/[Pp]lugins/TextMesh Pro/
+
+# Textures
+/[Aa]ssets/[Tt]extures/
+
+# Build
+/[Nn]ative[Bb]uild/
+/[Bb]uild/
+/[Bb]uilds/
+
+# Project Specific
+/[Aa]ssets/[Aa]udio/

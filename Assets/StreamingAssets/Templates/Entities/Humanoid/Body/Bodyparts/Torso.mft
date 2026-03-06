@@ -1,0 +1,16 @@
+# id: bodypart.humanoid.torso
+# author: mftdev
+
+Name: Torso
+Discription: ...
+
+Max Health: 50000
+
+Gathering:
+Excreting: 
+
+Consumtion:
+Production:
+
+Storage:
+SharedStorage:

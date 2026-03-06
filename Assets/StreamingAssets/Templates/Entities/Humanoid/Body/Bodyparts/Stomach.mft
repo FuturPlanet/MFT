@@ -1,0 +1,16 @@
+# id: bodypart.humanoid.stomach
+# author: mftdev
+
+Name: Stomach
+Discription: ...
+
+Max Health: 1000
+
+Gathering: mftdev.food, 120
+Excreting: 
+
+Consumtion: mftdev.food, 2
+Production: mftdev.bodyenergy, 180, mftdev.heat, 20, mftdev.biowaste, 1
+
+Storage: mftdev.food, 2400
+SharedStorage: mftdev.bodyenergy, 4200

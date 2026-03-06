@@ -1,0 +1,16 @@
+# id: bodypart.humanoid.heart
+# author: mftdev
+
+Name: Heart
+Discription: ...
+
+Max Health: 1000
+
+Gathering: 
+Excreting: 
+
+Consumtion: mftdev.bodyenergy, 50, mftdev.oxygen, 70
+Production: mftdev.heat, 50, mftdev.blood, 70
+
+Storage: 
+SharedStorage: mftdev.blood, 14000

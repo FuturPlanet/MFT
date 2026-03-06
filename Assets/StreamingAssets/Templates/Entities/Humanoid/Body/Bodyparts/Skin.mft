@@ -1,0 +1,16 @@
+# id: bodypart.humanoid.skin
+# author: mftdev
+
+Name: Skin
+Discription: ...
+
+Max Health: 20000
+
+Gathering:
+Excreting: 
+
+Consumtion:
+Production:
+
+Storage:
+SharedStorage:

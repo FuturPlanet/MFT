@@ -1,0 +1,16 @@
+# id: bodypart.humanoid.brain
+# author: mftdev
+
+Name: Brain
+Discription: ...
+
+Max Health: 1000
+
+Gathering: 
+Excreting: 
+
+Consumtion: mftdev.bodyenergy, 20, mftdev.blood, 12
+Production: mftdev.heat, 20
+
+Storage:
+SharedStorage:

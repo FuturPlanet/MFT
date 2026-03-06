@@ -1,0 +1,85 @@
+{
+    "version": 1,
+    "name": "DefaultActions",
+    "maps": [
+        {
+            "name": "General",
+            "id": "68750a1b-faf2-4152-97af-7a64f9cd905b",
+            "actions": [
+                {
+                    "name": "ToggleOptionCanvas",
+                    "type": "Button",
+                    "id": "54c099ed-e37b-45ee-8f04-024d1178ae80",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "c686f4aa-5f3f-4df8-9b63-2de16b759066",
+                    "path": "<Keyboard>/escape",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ToggleOptionCanvas",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "DialogWindow",
+            "id": "b655cf24-df43-4804-801e-c2adc25e66d1",
+            "actions": [
+                {
+                    "name": "Skip",
+                    "type": "Button",
+                    "id": "15cddbf9-1034-4af5-87a3-438e28a3eec3",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "8a85ccb4-64d3-4c44-8edc-39ad55914184",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Skip",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "58de9e96-1473-4dfc-bc12-a61d78aac507",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Skip",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "f9488bd2-380c-4485-891d-abc20bbe8271",
+                    "path": "<Mouse>/rightButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Skip",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

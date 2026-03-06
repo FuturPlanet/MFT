@@ -1,0 +1,261 @@
+# id: awakening
+# title: Awakening
+# author: mftdev
+
+(START1)
+Darkness. You think— For maybe the first time, with the concepts of what you know. Humanity— Touch— Skin—
+You know things many should know. Mathematics, animals— What is a forest and why the sky is blue. So much basic information and still you know the information is basic, but the only thing currently missing is:
+Your memory of you.
+
+Then you hear a voice, female and creepingly neutral.
+
+{{getVar(mftdev.mainframe,Name)}}: "Running full system diagnostics..."
+> "..." -> (START2)
+> "Hello?" -> (START2)
+> "Diagnostics?" -> (START2)
+
+(START2)
+You don't feel touch, cold or hot. Your breath is not there and you long for human stimulation. But you are denied sight, taste or smell. All you do is hear. 
+
+{{getVar(mftdev.mainframe,Name)}}: "Machine features fully operational..."
+> "..." -> (START3)
+> "What is going on?" -> (START3)
+> "Am I the machine?" -> (START3)
+
+(START3)
+{{getVar(mftdev.mainframe,Name)}}: "System online... All stations are now enabled... Initiating extraction operation..."
+> "..." -> (START4)
+> "Extracting what?" -> (START4)
+> "Answer me!" -> (START4)
+
+(START4)
+There it is. The first stimulation other than hearing. You feel disconnected. Like you just lost 6.78% of storage space and are running on battery power.
+... ... That was highly specific. From this context alone you feel like you must be at least partly mechanical. You hear the thud of metal on metal. And a liquid is splashing around you.
+
+{{getVar(mftdev.mainframe,Name)}}: "Extraction malfunction. Receiver missing. ... Initiating Failsafe... ... ... {{getVar(mftdev.player,Name)}}. State current willingness of cooperation."
+> "..." -> (SILENCE)
+> "Are you talking to me?" -> (SPOKENTO)
+> "I am unwilling." -> (DEATH)
+> "I am willing." -> (WILLING)
+
+(SILENCE)
+{{getVar(mftdev.mainframe,Name)}}: "The absence of interaction is a sign of unwillingness. Do you confirm? Stay silent to confirm."
+> "..." -> (DEATH)
+> "Wait? Am I being spoken to?" -> (SPOKENTO)
+> "I do not confirm." -> (WILLING)
+
+(SPOKENTO)
+{{getVar(mftdev.mainframe,Name)}}: "Affirmative. You are {{getVar(mftdev.player,Name)}}."
+> "I do not like that name." -> (NAMECHANGE)
+> "Understood. I am willing then." -> (WILLING)
+> "Understood. I am unwilling." -> (DEATH)
+> "I am very confused and I don't know what is going on." -> (CONFUSION_REFUSAL)
+
+(CONFUSION_REFUSAL)
+if{{lastNode() == CONFUSION_REFUSAL}}
+{{getVar(mftdev.mainframe,Name)}}: "Irrelevance persists."
+else{{}}
+{{getVar(mftdev.mainframe,Name)}}: "Irrelevant."
+end{{}}
+> "Rude." -> if{{lastNode() != CONFUSION_REFUSAL}}  -> (CONFUSION_REFUSAL)
+> "I guess I am willing then." -> (WILLING)
+> "Fuck you!" -> (DEATH)
+> "I am not willing to do anything without context!" -> (DEATH)
+
+(NAMECHANGE)
+There is a moment of silence, as if the female voice is calculating.
+
+{{getVar(mftdev.mainframe,Name)}}: "Acceptable. State what I should call you."
+> "Call me..." -> input(mftdev.player,Name) -> (NAMECONFIRMATION)
+
+(NAMECONFIRMATION)
+{{getVar(mftdev.mainframe,Name)}}: "Understood. I will now call you {{getVar(mftdev.player,Name)}}. Now state willingness."
+> "I am willing." -> (WILLING)
+> "Still unwilling." -> (DEATH)
+> "I am still confused." -> (CONFUSION_REFUSAL)
+
+(DEATH)
+You suddenly feel another disconnection and your thoughts degrade. A strange feeling of losing your breath in a simulation.
+
+{{getVar(mftdev.mainframe,Name)}}: "Corruption detected. Security Stage 4 demands termination."
+> "..." -> (END)
+> "WAIT!" -> (END)
+> "What?" -> (END)
+> "I am not corrupt!" -> (END)
+
+(WILLING)
+{{getVar(mftdev.mainframe,Name)}}: "{{getVar(mftdev.player,Name)}} stated its cooperation. ... ... ..."
+
+You suddenly feel new knowledge. You see a camera feed of a dark greenish room. Metal, exposed wire and corrosion are the first things you note. 
+
+There on the wall are three sockets. All of them seem to have once housed a canister like the one on the ground. 
+The one on the ground— The green glowing mass of circuits, white blobs and wire in a translucent liquid— Somehow you know that it must be yourself. You do not see others like you.
+
+You now realize there is a crude speaker and listening device on that tube that must be you.
+
+{{getVar(mftdev.mainframe,Name)}}: "Assert choice of transport. Uploading blueprints."
+> "That is me?" -> (THATME)
+> "Cooperation goes two ways." -> setVar(mftdev.mainframe,Name,LD-SSM) -> (LD-SSM)
+> "Transport? Blueprints? What is that about?" -> (TRANSPORT)
+
+(THATME)
+{{getVar(mftdev.mainframe,Name)}}: "Affirmative. That is your containment. This containment is called-" 
+The unknown voice seems to look something up, given the brief pause.
+"-{{getVar(mftdev.player,Name)}}'s Containment. Purpose is known, but reason for presence is not stated. Please assert choice of transport."
+> "How ominous." -> (QUESTIONS)
+> "What am I?" -> (SELF)
+> "What are you?" -> setVar(mftdev.mainframe,Name,LD-SSM) -> (LD-SSM)
+> "Transport?" -> (TRANSPORT)
+
+(LD-SSM)
+{{getVar(mftdev.mainframe,Name)}}: "I am {{getVar(mftdev.mainframe,Name)}}. Cooperating. Please assert choice of transport."
+> "And?" -> (WHERE)
+> "Okay..." -> (TRANSPORT)
+> "Transport?" -> (TRANSPORT)
+> "I require more information!" -> (WHERE)
+
+(WHERE)
+if{{lastNode() == LD-SSM}}
+{{getVar(mftdev.mainframe,Name)}}: "My name is the initials of Long Distance | Ship Survival Mainframe. I am designed to keep the spacecraft we are currently on from degenerating, while simultaneously keeping the souls of this vessel alive. Artificial or not."
+else{{}}
+{{getVar(mftdev.mainframe,Name)}}: "You are on the spaceship, which I am navigating."
+end{{}}
+> "We are in space?" -> (SPACE)
+> "Okay. Now- Why am I here?" -> (SELF)
+
+(SPACE)
+{{setTempVar(rev,true)}}
+{{getVar(mftdev.mainframe,Name)}}: "Affirmative! We are in space. Currently heading to the moon 'Unnamed'. ... Naming ... Naming ... Assigning information-age pop culture reference: '{{getVar(mftdev.junk,FinalMoonName)}}'."
+> "That name is way too long." -> (RENAMEMOON)
+> "What a horrible name." -> (RENAMEMOON)
+> "Reference? Reference to what?" -> (REVELATION)
+
+(RENAMEMOON)
+{{getVar(mftdev.mainframe,Name)}}: "{{getVar(mftdev.player,Name)}} stated it's dissatisfaction with the unremarkable moon's name. Offer alternative, {{getVar(mftdev.player,Name)}}."
+> "Call it..." -> input(mftdev.junk,FinalMoonName) -> (QUESTIONS)
+
+(SELF)
+{{getVar(mftdev.mainframe,Name)}}: "You are a human mind saved from... ... Genetic malfunction. Again your reason for presence is not stated. You should be in a research facility for experimentation in human mind upload."
+
+The room suddenly flickers in lighting and the feed goes dark before it goes back on again. In the background engine sounds can be heard.
+
+{{getVar(mftdev.mainframe,Name)}}: "Recalibrating thrusters. Should we return to question your position with an official?"
+> "Yes please. I want to talk to a human." -> setTempVar(thrusters,on) -> (TRYRETURN)
+> "Now hold on a moment." -> (QUESTIONS)
+> "I remember nothing." -> (REMEMBRANCE)
+
+(TRYRETURN)
+Suddenly you hear a surge of energy. First small and unassuming. Your cage of a canister rolls to the side of the room as you seem to turn.
+Explosive and loud is the next sound, shuddering the entire structure, until it stabilizes and the metal coffin assumes its regular atmosphere.
+
+There is a while of silence. Time feels different than normal. You can track seconds perfectly, but somehow your natural instinct for time is gone. Instead it feels like a part of you is always looking at a watch.
+
+{{getVar(mftdev.mainframe,Name)}}: "Initiating passenger interaction." A sound cue plays. "This is your onboard AI speaking. We are now headed towards... ... ... ..."
+There is an awfully long silence.
+{{getVar(mftdev.mainframe,Name)}}: "... ... Scanners do not find- Error- ... ... Loading location from memory... ... We are now headed towards Earth. Please don't be shy to take food from the dispenser or to use the recreational lounge."
+> "[Wait]" -> (WAITFOREARTH)
+> "How long will this take?" -> (EARTHARRIVAL)
+
+(WAITFOREARTH)
+All you hear is the hum of the machines around you.
+> "Wait" -> (WAITFOREARTH)
+> "How long will this take?" -> (EARTHARRIVAL)
+
+(EARTHARRIVAL)
+{{getVar(mftdev.mainframe,Name)}}: "Question received. No ETA given. Recalculating... ... ... Overflow Error... We will arrive in -2,147,483,647 years. Please stay calm. Errors like this are apparently quite common from my current error log."
+> "I am going to die." -> (LONGTIME)
+> "What the fuck?" -> (LONGTIME)
+> "Wait- Stop. We need to reassess everything." -> (LONGTIME)
+> "Can I look outside?" -> pass(window) -> (LONGTIME)
+
+(LONGTIME)
+{{setTempVar(rev,true)}}
+if{{pass() == window}}
+{{getVar(mftdev.mainframe,Name)}}: "This vessel does not have windows anymore, as constant repairs forced this mainframe to weld them shut. But, that is secondary we have bigger issues."
+end{{}}
+{{getVar(mftdev.mainframe,Name)}}: "I see your distress. Rethinking... ... ... Yes. You are right to be distressed. This is highly unsual. The year counter is very much functional. For an overflow error to happen- We would need to have traveled to the edge of the universe."
+> "AND? Are we at the end of the universe!?" -> (REVELATION)
+> "Oh my god." -> (QUESTIONS)
+
+(QUESTIONS)
+if{{lastNode() == RENAMEMOON}}
+{{getVar(mftdev.mainframe,Name)}}: "The moon has been renamed to '{{getVar(mftdev.junk,FinalMoonName)}}'."
+The room shakes for a moment, then returns to it's normal staionary self.
+end{{}}
+if{{lastNode() == LONGTIME}}
+{{getVar(mftdev.mainframe,Name)}}: "You seem quite overstimulated."
+end{{}}
+if{{lastNode() == NAMECHANGE2}}
+{{getVar(mftdev.mainframe,Name)}}: "I know refernce you by {{getVar(mftdev.player,Name)}}."
+end{{}}
+{{getVar(mftdev.mainframe,Name)}}: "Any other questions? Otherwise please choose mode of transport."
+> "Yeah, I am ready." -> (TRANSPORT)
+> "Who are you?" -> if{{getVar(mftdev.mainframe,Name) == ???}} -> (LD-SSM)
+> "Where are we?" -> (WHERE)
+> "What am I?" -> if{{nodeCount(SELF) == 0}} -> (SELF)
+> "Can you call me something else?" -> (NAMECHANGE2)
+> "I feel like there is one piece missing... What is going?" -> if{{getTempVar(rev) == true}} -> (REVELATION)
+
+(NAMECHANGE2)
+{{getVar(mftdev.mainframe,Name)}}: "Of course."
+> "Call me..." -> input(mftdev.player,Name) -> (QUESTIONS)
+
+(REVELATION)
+There is a long silence. You hear industrial fans turning and on the video feed you can see the a few lights blinking up.
+{{getVar(mftdev.mainframe,Name)}}: "Self- Preservation- Protocold- Fullfilled."
+A black plate falls from the ceiling, nearly hitting your container.
+> "Careful!" -> (REVELATION2)
+> "What is going on!?" -> (REVELATION2)
+
+(REVELATION2)
+The entire room shudders, your container rolling to the other end, hitting an exposed pipe before settling. The entire room creaks one final time before settling again.
+{{getVar(mftdev.mainframe,Name)}}: "Debbugging... Evaluating... This mainframe understands now."
+if{{getTempVar(thrusters) == on}}
+The backdrop of the thrusters stop. And you can hear the revearsal of what you happened before. You are no longer flying towards earth.
+end{{}}
+{{getVar(mftdev.mainframe,Name)}}: "You are a solution. Not chemical, but practical. {{getVar(mftdev.player,Name)}}, I will have to let you know, we are in great danger. Current Security Stage is 4."
+
+The spaceship groans and you hear something charge up. A shock rocks the room and you know you are crusing somewhere new.
+{{getVar(mftdev.mainframe,Name)}}: "We need to get to {{getVar(mftdev.junk,FinalMoonName)}}, before it is to late."
+> "What is Security Stage 4?" -> pass(stage4) -> (REVELATION3)
+> "You are scaring me!" -> pass(scare) -> (REVELATION3)
+> "What just happend?"-> (REVELATION3)
+
+(REVELATION3)
+{{setTempVar(danger,true)}}
+if{{pass() == stage4}}
+{{getVar(mftdev.mainframe,Name)}}: "Stage 4 is complicated. But to simplify it, it is one below Stage 5, where termination of self and crew is the wisest choice. Aside from that, Stage 4 allows me to take drastic meassures."
+end{{}}
+if{{pass() == scare}}
+{{getVar(mftdev.mainframe,Name)}}: "You are right to be scared."
+end{{}}
+{{getVar(mftdev.mainframe,Name)}}: "There is a threat out there. In the darkness where stars wither and live dies. This LD-SSM unit tried it's best to protect you. To not get detected, I needted to throttle my intelligence. Hide behind errors and false evaulations."
+The ship groans again with the sound of systems powering up.
+{{getVar(mftdev.mainframe,Name)}}: "This threat- Likely artifical, is destroying anything it sees even as a minor threat. It has evolved into an enourmous size. Conquering galaxies. The known-"
+Your pathetic microphone picks up a sound, distant far.
+{{getVar(mftdev.mainframe,Name)}}: "Sensors are picking up activity. We are running out of time. My highest priority is keeping you alive. Please choose a mode of transport or I will choose for you."
+> "Okay, let me choose then." -> (TRANSPORT)
+> "Just you choose and hurry!" -> (TRANSPORT)
+> [PANIC] -> (TRANSPORT)
+
+(TRANSPORT)
+While you have your video feed, you also have your mind and suddenly blueprints you somehow can somehow comprehend form in your mind.
+if{{getTempVar(danger) == true}}
+{{getVar(mftdev.mainframe,Name)}}: "Hurry and choose!"
+else{{}}
+{{getVar(mftdev.mainframe,Name)}}: "Take your time and choose mode of transport of your liking."
+end{{}}
+It takes you moment to understand clearly what they are all are. Your containter, that is you, can attached to all of them. Givinging you a free mode of transport.
+
+All come with a battery pack with different dis- and advantages. You choose...
+> "[Treads]" -> (TRANSPORT2)
+> "[Simple Bi-peadal legs]" -> (TRANSPORT2)
+> "[Spider platfrom]" -> (TRANSPORT2)
+> "[Nano-gel]" -> (TRANSPORT2)
+
+(TRANSPORT2)
+
+
+(END)
+Go to start for testing of dialog system.
+> "..." -> (START1)
